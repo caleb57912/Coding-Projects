@@ -61,9 +61,10 @@ Each project pins its dependencies in its own `requirements.txt` and runs in its
 | Repo | Focus |
 | --- | --- |
 | [SOC-Homelab](https://github.com/caleb57912/SOC-Homelab) | Detect and respond: SIEM, endpoint and network telemetry, threat intel |
-| [RMM-Homelab](https://github.com/caleb57912/RMM-Homelab) | Manage and automate: inventory, patching, scripting, remote access |
-| [GRC-Homelab](https://github.com/caleb57912/GRC-Homelab) | Govern: policies, CIS Controls v8 assessment, risk register, compliance reporting |
-| [AWS-Migration-Design](https://github.com/caleb57912/AWS-Migration-Design) | Cloud architecture: healthcare workload migration design and cost estimate |
+| RMM-Homelab | Manage and automate: inventory, patching, scripting, remote access (not public yet) |
+| GRC-Homelab | Govern: policies, CIS Controls v8 assessment, risk register, compliance reporting (not public yet) |
+| [AWS-Migration-Design](https://github.com/caleb57912/AWS-Migration-Design) | Cloud architecture: healthcare workload migration design, Terraform, and a failure-tested live deploy |
+| [Threat-Triages](https://github.com/caleb57912/Threat-Triages) | Real EDR and email alert triages from IT operations work |
 
 Tools built here get used in those labs, and the labs supply the data and problems these tools are built for.
 
