@@ -2,6 +2,10 @@
 
 Finds live subdomains of a domain from a wordlist.
 
+[← Recon](../README.md) · [Roadmap](../../ROADMAP.md)
+
+**Status:** Planned. No code yet.
+
 ## Problem
 
 Mapping an organization's attack surface starts with finding what hostnames exist. This does it the simplest way: guess `word.domain.com`, resolve it, keep the ones that answer.

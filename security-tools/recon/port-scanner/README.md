@@ -1,10 +1,14 @@
 # Port Scanner
 
-A TCP port scanner built on raw sockets.
+A TCP connect scanner built directly on Python's `socket` module.
+
+[← Recon](../README.md) · [Roadmap](../../ROADMAP.md)
+
+**Status:** First up. No code yet; M1 is next.
 
 ## Problem
 
-Nmap already does this. The point is to understand what a scanner actually does under the hood — open a socket, attempt a connection, read the result — before automating Nmap in a later project.
+Nmap already does this. The point is to understand what a scanner actually does under the hood (open a socket, attempt a connection, read the result) before automating Nmap in a later project.
 
 ## Libraries
 
@@ -24,4 +28,4 @@ You can run it against a host in your lab, get a list of open ports with service
 
 ## Rules
 
-Scan only hosts you own or are authorized to test — your own lab. Nothing on this list is to be pointed at systems you don't control.
+Scan only hosts you own or are authorized to test, such as your own lab. Never point it at systems you don't control.

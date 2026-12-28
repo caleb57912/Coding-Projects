@@ -25,7 +25,7 @@ No test setup exists yet.
 
 ## Conventions
 - These are learning projects. Follow the milestones in order and don't build ahead of the current one unless asked.
-- READMEs cover Problem, Usage, How it works, What I learned.
+- Project READMEs follow `_templates/project-README.md`. Add Usage, How it works and What I learned once the tool runs.
 - When a project's status changes, update its README, the roadmap and the root index together.
 - Read keys and secrets from environment variables. Replace private values in samples with `<REDACTED>`.
 - Scan only systems you own or are authorized to test.

@@ -1,10 +1,14 @@
 # Nmap Automapper
 
-Wraps Nmap to scan a list of targets and turn the output into a clean report.
+Wraps Nmap to scan a list of targets and turns the output into a clean report.
+
+[← Recon](../README.md) · [Roadmap](../../ROADMAP.md)
+
+**Status:** Planned. No code yet.
 
 ## Problem
 
-Running Nmap by hand across many hosts and reading raw output is slow. This drives Nmap programmatically and parses the results into something searchable — and ties back to the port-scanner project by comparing findings.
+Running Nmap by hand across many hosts and reading raw output is slow. This drives Nmap programmatically and parses the results into something searchable, and ties back to the [port scanner](../port-scanner) by comparing findings.
 
 ## Libraries
 

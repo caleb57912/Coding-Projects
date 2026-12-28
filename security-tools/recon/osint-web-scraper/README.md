@@ -2,9 +2,13 @@
 
 Collects open-source information about a target from public web pages.
 
+[← Recon](../README.md) · [Roadmap](../../ROADMAP.md)
+
+**Status:** Planned. No code yet.
+
 ## Problem
 
-A lot of reconnaissance is reading public pages and pulling out the useful parts — links, email addresses, technologies, references. This automates that gathering and the parsing.
+A lot of reconnaissance is reading public pages and pulling out the useful parts: links, email addresses, technologies, references. This automates that gathering and the parsing.
 
 ## Libraries
 
