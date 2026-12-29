@@ -2,82 +2,90 @@
 
 # 💻 Coding Projects
 
-**The code I write to get better at programming and to solve real security and IT problems.**
+**Python security tools, planned one milestone at a time, to understand how recon and password attacks work by building them.**
 
-<img src="https://img.shields.io/badge/Status-Getting_started-F2A900?style=for-the-badge">
-<img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/Focus-Security_Tooling-C8202F?style=for-the-badge">
+<img src="https://img.shields.io/badge/Status-Planning-F2A900?style=for-the-badge" alt="Status: planning">
+<img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Language: Python">
+<img src="https://img.shields.io/badge/Focus-Security_Tooling-C8202F?style=for-the-badge" alt="Focus: security tooling">
 
 </div>
 
 ---
 
-> ### 📖 Start here: [**Security Tools →**](security-tools/)
-> The first theme: Python tools for recon, log analysis, automation, threat intel and forensics.
+> ### 📖 Start here: [**Security Tools Roadmap →**](security-tools/ROADMAP.md)
+> Five tools in build order, with the libraries each one uses.
+> This repo is at the planning stage: it holds build plans, and no code is committed yet.
 
-## 🎯 Mission
+## 🎯 What it does
 
-Become as fluent in Python as I am in English, and use it to build tools I'd actually run on the job.
+I work in IT operations at an MSP and run a SOC on my home network, with RMM and GRC platforms planned. Projects here start from a real task in that work: something I did by hand, a gap in a tool, or a question I wanted answered from data.
 
-I work in IT operations at an MSP and run a SOC, RMM and GRC program on my home network. Every project here starts from a real task in that work: something I did by hand, a gap in a tool, or a question I wanted answered from data.
+- **Learn the mechanics first.** The port scanner comes before the Nmap automation, so I know what a scan does before I automate one.
+- **Build in milestones.** Every tool has five milestones and a "Done when" test, written before the code.
+- **Set the limits up front.** Every plan states what the tool may be used against.
 
-## 🧩 How this repo is organized
+The goal: become as fluent in Python as I am in English, and use it to build tools I'd actually run on the job.
 
-Projects are grouped into themes. Each theme has its own folder, its own index and its own README.
+## 🗺️ What I'm building, in order
 
-| Theme | Focus | Status |
-| --- | --- | --- |
-| [**Security Tools**](security-tools/) | Recon, log analysis, automation, threat intel and forensics tooling | 🚧 Active |
-| Scripting & Automation | General IT and sysadmin scripts outside security | 🔜 Planned |
-| Fundamentals | Exercises and small programs that build core Python skills | 🔜 Planned |
+| # | Project | What it will do | Why it matters | Status |
+| --- | --- | --- | --- | --- |
+| 1 | [port-scanner](security-tools/recon/port-scanner) | Find open TCP ports and read service banners | Shows what a scanner does under the hood | 🎯 First up |
+| 2 | [subdomain-enumerator](security-tools/recon/subdomain-enumerator) | Find live subdomains from a wordlist | Attack surface mapping starts with known hostnames | 🔜 Planned |
+| 3 | [hash-cracker](security-tools/forensics/hash-cracker) | Recover the input behind a hash from a wordlist | Shows how fast weak password hashing fails | 🔜 Planned |
+| 4 | [osint-web-scraper](security-tools/recon/osint-web-scraper) | Collect links, emails and other details from public pages | Automates the page-by-page part of recon | 🔜 Planned |
+| 5 | [nmap-automapper](security-tools/recon/nmap-automapper) | Run Nmap across a target list and build one report | Replaces reading raw output host by host | 🔜 Planned |
 
-## 🗂️ Project index
+Two more themes are planned after Security Tools: **Scripting & Automation** (general IT and sysadmin scripts) and **Fundamentals** (exercises that build core Python skills).
 
-| Project | Theme | What it does | Status |
-| --- | --- | --- | --- |
-| [port-scanner](security-tools/recon/port-scanner) | Security Tools · recon | TCP port scanner on raw sockets | 🚧 Building |
-| [subdomain-enumerator](security-tools/recon/subdomain-enumerator) | Security Tools · recon | Finds live subdomains from a wordlist | 🔜 Planned |
-| [hash-cracker](security-tools/forensics/hash-cracker) | Security Tools · forensics | Dictionary / brute-force hash recovery | 🔜 Planned |
-| [osint-web-scraper](security-tools/recon/osint-web-scraper) | Security Tools · recon | Collects OSINT from public pages | 🔜 Planned |
-| [nmap-automapper](security-tools/recon/nmap-automapper) | Security Tools · recon | Drives Nmap across targets, reports results | 🔜 Planned |
+## 🏗️ How each project works
 
-See the [Security Tools roadmap](security-tools/ROADMAP.md) for build order and the library map.
+Every project has its own folder and a README based on [one template](_templates/project-README.md):
 
-## 📐 Project standards
-
-Every project folder follows the same shape, from [`_templates/project-README.md`](_templates/project-README.md):
-
-| Section | Purpose |
+| Stage | Sections |
 | --- | --- |
-| **Problem** | The real task or question that started it |
-| **Usage** | How to install and run it, with an example |
-| **How it works** | The design, and the Python concepts it uses |
-| **What I learned** | Mistakes, fixes and what I'd change |
+| **Before the code** | Problem, Libraries, Build plan, Done when, Rules |
+| **Once it runs** | Usage, How it works, What I learned |
 
-Each project pins its dependencies in its own `requirements.txt` and runs in its own virtual environment.
+Each tool will run in its own virtual environment with its dependencies pinned in its own `requirements.txt`.
+
+## 🔒 Security notes
+
+- **Authorized use only.** These tools are for systems I own or am authorized to test. Each project README has its own rules.
+- **Secrets.** Keys will be read from environment variables, never hardcoded.
+- **Sanitization.** Public IPs, domain names, credentials and API keys are removed from sample data, logs and screenshots before publishing. Redacted values appear as `<REDACTED>`.
+
+## 🧰 Tech stack
+
+Planned for the first five tools. The [library map](security-tools/ROADMAP.md#library-map) shows which tool uses what.
+
+| Tool | Purpose |
+| --- | --- |
+| Python | Language for every project |
+| `socket` | TCP connections and DNS resolution |
+| `multiprocessing` | Parallel scanning and hash search |
+| `hashlib` | Hashing |
+| `requests`, `beautifulsoup4`, `scrapy` | Fetching, parsing and crawling web pages |
+| `subprocess` and Nmap | Running Nmap from Python |
+
+## 📁 Repository map
+
+| Path | What's inside |
+| --- | --- |
+| [`security-tools/`](security-tools) | Security tool plans, grouped by domain |
+| [`security-tools/ROADMAP.md`](security-tools/ROADMAP.md) | Build order and library map |
+| [`_templates/`](_templates) | README template for new projects |
 
 ## 🔗 Related work
 
 | Repo | Focus |
 | --- | --- |
-| [SOC-Homelab](https://github.com/caleb57912/SOC-Homelab) | Detect and respond: SIEM, endpoint and network telemetry, threat intel |
+| [SOC-Homelab](https://github.com/caleb57912/SOC-Homelab) | Detect and respond: a SOC segment defending a real home network |
+| [Threat-Triages](https://github.com/caleb57912/Threat-Triages) | Real EDR, email and sign-in alert triages, sanitized, with runbooks |
+| [AWS-Migration-Design](https://github.com/caleb57912/AWS-Migration-Design) | Cloud security architecture: a HIPAA-aligned migration in Terraform |
+| [AI-Tools](https://github.com/caleb57912/AI-Tools) | Free, offline Windows tools for password hygiene and medical scans |
 | RMM-Homelab | Manage and automate: inventory, patching, scripting, remote access (not public yet) |
 | GRC-Homelab | Govern: policies, CIS Controls v8 assessment, risk register, compliance reporting (not public yet) |
-| [AWS-Migration-Design](https://github.com/caleb57912/AWS-Migration-Design) | Cloud architecture: healthcare workload migration design, Terraform, and a failure-tested live deploy |
-| [Threat-Triages](https://github.com/caleb57912/Threat-Triages) | Real EDR and email alert triages from IT operations work |
-
-Tools built here get used in those labs, and the labs supply the data and problems these tools are built for.
-
-## 📁 Repository map
-
-| Folder | What's inside |
-| --- | --- |
-| [`security-tools/`](security-tools) | **Security tooling, grouped by domain** |
-| [`_templates/`](_templates) | README template for new projects |
-
-## 🔒 Privacy & sanitization
-
-Tools here are tested against my own network and lab. Sample data, logs and screenshots have public IPs, domain names, credentials and API keys removed before they're published. Redacted values appear as `<REDACTED>`. Keys and secrets are read from environment variables, never hardcoded.
 
 ---
 

@@ -1,6 +1,10 @@
 # Hash Cracker
 
-Recovers the input behind a password hash by dictionary and brute-force search — a tool for understanding why weak password hashing fails.
+Recovers the input behind a password hash with a dictionary search, to show why weak password hashing fails.
+
+[← Forensics](../README.md) · [Roadmap](../../ROADMAP.md)
+
+**Status:** Planned. No code yet.
 
 ## Problem
 
@@ -24,4 +28,4 @@ Given a hash, its type, and a wordlist, it finds the matching input if the wordl
 
 ## Rules
 
-Only crack hashes from your own systems or test data — test your own password strength, or lab accounts you control. Not for credentials you don't own.
+Only crack hashes from your own systems or test data: your own passwords, or lab accounts you control. Not for credentials you don't own.
